@@ -51,7 +51,7 @@ FAISS stores its index with pickle, which can run code when loaded. For this rea
 ## Project structure
 
 ```text
-RAG_MODEL/
+constitution-rag-chatbot/
 |-- main.py
 |-- build_index.py
 |-- requirements.txt
